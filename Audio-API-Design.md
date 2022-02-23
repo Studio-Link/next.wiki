@@ -14,7 +14,7 @@
 - PipeWire
 
 ## Android
--AAudio
+- AAudio
 
 ## iOS
 - Core Audio
