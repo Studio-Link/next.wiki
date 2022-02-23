@@ -1,20 +1,20 @@
 # Supported Backends
 
 ## Windows
-- WASAPI
-- ASIO
+- WASAPI [portaudio]
+- ASIO [portaudio]
 
 ## macOS
-- Core Audio
+- Core Audio [portaudio, baresip]
 
 ## Linux
-- JACK
-- Pulseaudio
-- ALSA
-- PipeWire
+- JACK [portaudio, baresip]
+- Pulseaudio [?]
+- ALSA [portaudio, baresip]
+- PipeWire [?]
 
 ## Android
-- AAudio
+- AAudio [?]
 
 ## iOS
-- Core Audio
+- Core Audio [baresip]
